@@ -1,10 +1,12 @@
 This just shows the status of the project.
 
-## Metadata
+# Metadata
 
 Complete
 
-## Code
+# Code
+
+## HTML
 
 ### Ribbon
 
@@ -13,6 +15,8 @@ Started
 ### Settings menu
 
 Started
+
+## JavaScript
 
 ### Basic functionality
 
